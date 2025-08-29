@@ -1,0 +1,67 @@
+ body {
+            font-family: Arial, sans-serif;
+            background-color: #000000; /* Fundo preto */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: #fff; /* Texto branco */
+        }
+        .container {
+            background-color: #222222; /* Fundo escuro para o formulário */
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(15, 0, 175, 0.2); /* Sombra vermelha suave */
+            width: 350px;
+        }
+        h2 {
+            text-align: center;
+            color: #007bff; /* Azul escuro para o título */
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            font-size: 14px;
+            color: #ffffff; /* Vermelho para os rótulos */
+            display: block;
+            margin-bottom: 5px;
+            padding-right: 10px; /* Adicionando um pouco de padding à direita */
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            font-size: 14px;
+            border: 1px solid #2600ff; /* Borda vermelha para os campos */
+            border-radius: 4px;
+            background-color: #333333; /* Fundo escuro dos campos */
+            color: #fff; /* Texto branco nos campos */
+            box-sizing: border-box; /* Garante que padding e border não afetem a largura total */
+        }
+        input[type="submit"] {
+            width: 100%;
+            padding: 12px;
+            background-color: #007bff; /* Azul para o botão */
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background-color: #0056b3; /* Azul mais escuro no hover */
+        }
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="tel"]:focus,
+        input[type="password"]:focus {
+            border-color: #ffffff; /* Borda vermelha no foco */
+            background-color: #444444; /* Leve destaque no fundo ao focar */
+        }
+        .form-group input[type="submit"] {
+            margin-top: 10px;
+        }
